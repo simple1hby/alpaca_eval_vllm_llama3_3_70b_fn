@@ -12,4 +12,5 @@ alpaca_eval_vllm_llama3_3_70b_fn:
     temperature: 0.0
     top_p: 1.0
     batch_size: 900
+    demo
   fn_completion_parser: "ranking_parser"
